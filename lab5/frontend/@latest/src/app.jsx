@@ -1,38 +1,56 @@
-const data = {
-    name: "aman",
+const User = () => {
+  const data = {
+    name: "Ramesh Mishra",
     age: 32,
     isAdmin: false,
     theme: "dark",
+  };
+
+  return (
+    <>
+      <h1>Name : {data.name}</h1>
+      <h2>Age: {data.age}</h2>
+    </>
+  );
 };
 
-const User = () => {
-    return <h2>Romesh Khana</h2>;
-};
-
-const Name = () => {
-    return (
-        <>
-            <h1>Name: {data.name}</h1>
-            <h2>Age: {data.age}</h2>
-            <h3>Admin: {String(data.isAdmin)}</h3>
-            <h4>Theme: {data.theme}</h4>
-        </>
-    );
-};
-
-const Book = () => {
-    return <p>Let us</p>;
+const Book = (props) => {
+  return (
+    <>
+      <h1>Book Name: {props.name}</h1>
+      <h2>Price: {props.price}</h2>
+      <h3>Author: {props.author}</h3>
+    </>
+  );
 };
 
 function App() {
-    return (
-        <>
-            <h1>Welcome the</h1>
-            <User />
-            <Book />
-            <Name />
-        </>
-    );
+  const bookData = [
+    {
+      name: "Let Us Java",
+      author: "Yashwant Kanitkar",
+      price: 750,
+    },
+    {
+      name: "Let Us React",
+      author: "Vikash Kanitkar",
+      price: 950,
+    },
+    {
+      name: "Let Us NodeJs",
+      author: "Suresh Kanitkar",
+      price: 650,
+    },
+  ];
+
+  return (
+    <>
+      <h1>Welcome to React</h1>
+      <User />
+      <Book name="let Us c" author="Yashwant Kanitkar" price="355" />
+      <Book {...bookData} />
+    </>
+  );
 }
 
 export default App;
