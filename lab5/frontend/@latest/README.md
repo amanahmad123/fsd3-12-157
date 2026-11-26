@@ -146,3 +146,19 @@ Every component must have a closing tag or be self-closing.
 - Use PascalCase for component names, such as `ProductList`.
 - Components must be properly closed.
 - React components return JSX.
+
+
+
+
+
+
+
+
+
+
+React Import/ Export 
+Any Component
+- must start with capital letter 
+- extension must be .jsx 
+- must return some html / other componenet content
+- it may be 
